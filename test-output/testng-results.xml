@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-29T14:48:31 IST" name="Default suite" finished-at="2025-12-29T14:49:16 IST" duration-ms="44517">
+    <groups>
+    </groups>
+    <test started-at="2025-12-29T14:48:31 IST" name="Default test" finished-at="2025-12-29T14:49:16 IST" duration-ms="44517">
+      <class name="com.CSVFileDataTesting.CSVFileDataTesting">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.CSVFileDataTesting.CSVFileDataTesting@6ed3ccb2]" started-at="2025-12-29T14:48:31 IST" name="setup" finished-at="2025-12-29T14:48:39 IST" duration-ms="7779" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="TestingBlog()[pri:0, instance:com.CSVFileDataTesting.CSVFileDataTesting@6ed3ccb2]" started-at="2025-12-29T14:48:39 IST" name="TestingBlog" finished-at="2025-12-29T14:49:15 IST" duration-ms="36356" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestingBlog -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.CSVFileDataTesting.CSVFileDataTesting@6ed3ccb2]" started-at="2025-12-29T14:49:15 IST" name="tearDown" finished-at="2025-12-29T14:49:16 IST" duration-ms="358" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.CSVFileDataTesting.CSVFileDataTesting -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
